@@ -10,6 +10,7 @@ repo_url: "https://github.com/fablabbcn/mdef-template"
 nav:
   - HOME: index.md
   # - ABOUT: about/me.md
+  - MDEF02: mdef_02/mdef_02.md
   - STUDIO 01:
       - Context: studio_01/context.md
       - Prototyping the Actions: studio_01/action_prototypes.md
@@ -41,7 +42,6 @@ nav:
   #     - Reflections: term_02/cognitive_orgies/reflections.md
   #   - Cognitive Orgies 02:
   - MDEFest: mdefest/mdefest.md
-  - MDEF02: mdef_02/mdef_02.md
 
 extra:
   social:

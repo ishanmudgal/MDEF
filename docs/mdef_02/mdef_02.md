@@ -1,5 +1,9 @@
 # **Music, _Todos Los Dias_**
 
+!!! tip inline end ""
+
+    ![](../images/mdef_02/days/main_1.gif)
+
 When I tried to begin a project about musical instruments I felt lost. It took me some time to realise, making music was hardly a part of my life anymore. I've been practicing my guitar and shaker, and want to bring back making, and making music to my life.
 
 This is an ode to reconnecting with music, through my body, my mind and my heart.
