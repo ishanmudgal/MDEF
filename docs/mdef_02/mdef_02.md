@@ -1,4 +1,4 @@
-# **Music, Todos Los Dias**
+# **Music, _Todos Los Dias_**
 
 When I tried to begin a project about musical instruments I felt lost. It took me some time to realise, making music was hardly a part of my life anymore. I've been practicing my guitar and shaker, and want to bring back making, and making music to my life.
 
@@ -6,7 +6,7 @@ This is an ode to reconnecting with music, through my body, my mind and my heart
 
 ## **Day 01**
 
-==**Making midi controllers**==
+**Making midi controllers**
 
 When I came to study my masters, I left behind all my instruments and control surfaces. Here in Barcelona, I decided to make myself a few.
 
@@ -24,13 +24,13 @@ I was able to hook up the potentiometer and get it working. I had some issues du
 
 ## **Day 02**
 
-==**Shaker Maker**==
+**Shaker Maker**
 
 Was at first a bit like oh fuck where am I going with this. Then saw an insta post about the version of us that we want to be, and a technique to let it dictate one thing to do in the day. I didn't do this. It also said not to scroll insta. Something about casinos? Like a metaphor thing.
 
 Felt INSANELY good to send Saul & Manuela updates for the project.
 
-**Makin shakers**
+_Makin shakers_
 
 The task: Make shakers but you're only allowed to use things from the street (no tape, glue, etc. either)
 
@@ -42,9 +42,9 @@ The even bigger problem was the containers. I realised cylinders or spheres allo
 
 ## **Day 03**
 
-==**Getting Somewhere**==
+**Performance Pressure**
 
-Day 3 was kinda hard. I was well hungover from the night of seeing MDEF 01 projects in action at Jamboree. It was very inspiring though. The original plan for the day was to play/practice music in public, to break the fear barrier I have in that regard. I was feeling anxious and fearful of it, ended up not doing it. I decided to take a chill day and build the earlier projects further.
+Day 3 was kind of hard. I was well hungover from the night of seeing MDEF 01 projects in action at Jamboree. It was very inspiring though. The original plan for the day was to play/practice music in public, to break the fear barrier I have in that regard. I was feeling anxious and fearful of it, ended up not doing it. I decided to take a chill day and build the earlier projects further.
 
 I gave another attempt to finish the controller with the goal of using it to change effects on a beat made on another midi instrument, to reach closer to the goal of a hands-on music interface so i have to touch the software less while performing.
 
