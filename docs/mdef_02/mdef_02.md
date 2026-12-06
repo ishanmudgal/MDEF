@@ -6,7 +6,7 @@ This is an ode to reconnecting with music, through my body, my mind and my heart
 
 ## **Day 01**
 
-**Making midi controllers**
+**_Making midi controllers_**
 
 When I came to study my masters, I left behind all my instruments and control surfaces. Here in Barcelona, I decided to make myself a few.
 
@@ -22,27 +22,39 @@ To use one potentiometer and make it function as a midi controller to control my
 
 I was able to hook up the potentiometer and get it working. I had some issues due to the internal voltage of the arduino not properly supporting the potentiometer voltage. I also had issues with the used and aged breadboard so all my connections were loose, resulting in very unstable readings. I just about managed to remap the voltage and get it working, but hardly had the midi messages working, but it was 4 am by that time, entonces - time to sleep, and take this up another day.
 
+??? note "images"
+
+    ![](../images/mdef_02/days/day_1_1.jpg)
+    ![](../images/mdef_02/days/day_1_2.jpg)
+    ![](../images/mdef_02/days/day_1_3.jpg)
+    ![](../images/mdef_02/days/day_1_4.png)
+
 ## **Day 02**
 
-**Shaker Maker**
-
-Was at first a bit like oh fuck where am I going with this. Then saw an insta post about the version of us that we want to be, and a technique to let it dictate one thing to do in the day. I didn't do this. It also said not to scroll insta. Something about casinos? Like a metaphor thing.
-
-Felt INSANELY good to send Saul & Manuela updates for the project.
-
-_Makin shakers_
+**_Shaker Maker_**
 
 The task: Make shakers but you're only allowed to use things from the street (no tape, glue, etc. either)
 
-Mostly wasn't that successful, the beer can with sand and gravel sounded about right, but carrying it around and playing it didn't do anything somehow. I feel it would need a bit more time, love and care to make an instrument, specially if I'm doing it from my environment.
+Mostly wasn't that successful, the beer can with sand and gravel sounded about right, but carrying it around and playing it didn't do anything for me somehow. I feel it would need a bit more time, love and care to make an instrument, especially if I'm doing it from my environment only.
 
-I was conscious of the dry leaves, but not of much else. Where could I find the right materials, what would sound good? Maybe the beach? It has nice gravel.
+In terms of materials, I was conscious of the dry leaves, but not of much else. Where could I find the right materials, what would sound good? Maybe the beach? It has nice gravel.
 
-The even bigger problem was the containers. I realised cylinders or spheres allow more movement and flow in general. Whereas the box one wasn't that great.
+The even bigger problem was the containers. I realised cylinders or spheres allow more movement and flow in general. Whereas the box one wasn't that great, and was difficult to play.
+
+??? tip "side-note"
+
+    Was at first a bit like "where am I going with this?". Then saw an insta post about the version of us that we want to be, and a technique to let it dictate one thing to do in the day. I didn't do this. It also said not to scroll insta. Something about casinos? Like a metaphor that the world is a casino and we either buy in or we can't access it. Not a fan of gambling though.
+
+??? note "images"
+
+    ![](../images/mdef_02/days/day_2_4.gif)
+    ![](../images/mdef_02/days/day_2_1.jpg)
+    ![](../images/mdef_02/days/day_2_2.jpg)
+    ![](../images/mdef_02/days/day_2_3.jpg)
 
 ## **Day 03**
 
-**Performance Pressure**
+**_Performance Pressure_**
 
 Day 3 was kind of hard. I was well hungover from the night of seeing MDEF 01 projects in action at Jamboree. It was very inspiring though. The original plan for the day was to play/practice music in public, to break the fear barrier I have in that regard. I was feeling anxious and fearful of it, ended up not doing it. I decided to take a chill day and build the earlier projects further.
 
@@ -53,3 +65,5 @@ If I get done with this and the business studies submission, I will also work on
 ## **Day 04**
 
 _Coming soon..._
+
+---
