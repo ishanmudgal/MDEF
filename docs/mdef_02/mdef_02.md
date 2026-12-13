@@ -10,7 +10,7 @@ This is an ode to reconnecting with music, through my body, my mind and my heart
 
 ## **Day 01**
 
-**_Making midi controllers_**
+**_Making MIDI Controllers_**
 
 When I came to study my masters, I left behind all my instruments and control surfaces. Here in Barcelona, I decided to make myself a few.
 
@@ -62,11 +62,50 @@ The even bigger problem was the containers. I realised cylinders or spheres allo
 
 Day 3 was kind of hard. I was well hungover from the night of seeing MDEF 01 projects in action at Jamboree. It was very inspiring though. The original plan for the day was to play/practice music in public, to break the fear barrier I have in that regard. I was feeling anxious and fearful of it, ended up not doing it. I decided to take a chill day and build the earlier projects further.
 
-I gave another attempt to finish the controller with the goal of using it to change effects on a beat made on another midi instrument, to reach closer to the goal of a hands-on music interface so i have to touch the software less while performing.
+I gave another attempt to finish the controller with the aim of using it to change effects on a beat made on another midi instrument, to reach closer to the goal of a hands-on music interface so i have to touch the software less while performing. After struggling for hours with the code, managing haywire voltage readings and mapping the values to the MIDI range (0-127), I was still not able to get working MIDI messages. Finally almost ready to give up, I tried to throw in the code directly into the Arduino Control Surface library's code, and it worked. It worked great, running data from two potentiometers across the MIDI bridge, and was ready for use in the software in almost a single line of code!
 
-If I get done with this and the business studies submission, I will also work on the shakers, building a more usable one, this time allowing other materials.
+I tested it in the software, and it was really effective, mostly smooth (one of the controllers had loose wiring) and was as good as the knobs on any store-bought musical device.
 
 ## **Day 04**
+
+**_Light Controller_**
+
+I wanted to try using a photoresistor to see if I could use environmental light as a midi controller. Conceptually I'm not sure what it could result in, but it would allow environmental inputs, which I would like to work with in the future. Imagine making music, but the sounds are always affected by your environment, including the lighting, colours, wind, pollution and more. These could even become inputs for generative music or art.
+
+I hooked up the photoresistor as a voltage divider, and had readings coming in smoothly. The readings were from 0-4095 so I had to map it to 0-127 (MIDI values are always in a range of 0-127). I used the control surface library’s sendControlChange function to send midi values, and although this worked, it kept crashing the midi receiver (Hairless Midi-Serial Bridge). Technically it was working, but probably flooding the midi receiver.
+
+I had it working, but then I ran into an issue with my serial monitor in the Arduino IDE. It stopped opening entirely after Hairless MIDI crashed. Despite restarting all the softwares, disconnecting the MIDI-Serial bridge, reconnecting all the hardware connections, changing all the USB-OTG settings to all possible settings and even restarting the pc, this kept happening. Still not sure what caused it, but having the usb mode and type set to ‘hardware CDC’ despite the upload saying I required USB-OTG, seemed to finally work, although it had not before.
+
+## **Day 05**
+
+**_It's working!_**
+
+After an entire day, I finally I got it working! But it crashed the MIDI bridge again! At this point I was very frustrated, and decided to try a different approach. Since I had set up the photoresistor to act like a voltage divider (just like the potentiometers), and because it gave a range from 0-4095, I decided to try throwing the input straight into the code from the Control Surface library.
+
+It worked great! And while being frustrating after all the code I had written, it taught me something important. The function in the library is really powerful. It auto maps any potential range uptill 16383 directly to 0-127 (MIDI range) while also adding optimal delay to allow smoothness while managing the load. The people who create these libraries have considered everything, and I am looking forward to playing with more of its huge collection of functions and tools to bridge technology and experience, while trusting the creators and their work to hold up my project.
+
+It was time to test the light-based controller in the music software. And it worked great! The best part was that all three controllers were working simultaneously, with no crash or lag at all. On one side, with a few more simple potentiometers, this could become the control surface that I’ve been wanting, while replacing the potentiometers with other sensors could create a variety of new ways to control the software, including environmental inputs, vital signs like heart-rate, movement, and more.
+
+??? tip "Why MIDI"
+
+    The main purpose of using MIDI as a method is that music softwares are built to allow infinite control through MIDI controllers. I can now map the light sensor to absolutely anything. It can change the pitch of an instrument, or add effects, control volume, and a lot more. It can also control non-music softwares including visual-based ones like Touch Designer, or even light controller softwares for stages and performances.
+
+## **Day 06**
+
+**_Makin' Music_**
+
+Armed with three controllers – one slider, one rotary and a light sensor – it was finally time to play around with the software! I plugged them all in, giving them different functions. I applied a multitude of effects to a single control so I could change and control it by controlling the light falling on the sensor. It felt amazing to control it like this, similar to some modern interfaces using proximity sensors, except I built it from scratch with almost a single line of code per controller.
+
+A few friends came over and played around as well and I loved seeing them have fun with it! Mostly they were playing with the settings I had already left on, but it would be interesting to see how someone would apply the use of a light based midi controller. I also ended up playing with my lamp and phone torch, and also with the shadows of my hands and fingers. It was also interesting how the sound would suddenly change because someone walked into the balcony, or opened a door, or leaned over the table.
+
+Although not a very complex device or anything life-changing, the feeling of making something and playing with it is always amazing. And also thinking about how one would use it. I keep thinking of my morning alarms, what if I could have one that matches with the threshold of light from the sun until it rings? An instrument that changes effects and tones based on the lighting conditions and colours of the environment?
+
+<!--
+## **Day 07**
+
+**_Light Controller_** -->
+
+## **Day 07**
 
 _Coming soon..._
 
