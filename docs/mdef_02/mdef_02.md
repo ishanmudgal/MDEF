@@ -66,6 +66,11 @@ I gave another attempt to finish the controller with the aim of using it to chan
 
 I tested it in the software, and it was really effective, mostly smooth (one of the controllers had loose wiring) and was as good as the knobs on any store-bought musical device.
 
+??? note "images"
+
+    ![](../images/mdef_02/days/day_3_1.png)
+    ![](../images/mdef_02/days/day_3_2.gif)
+
 ## **Day 04**
 
 **_Light Controller_**
@@ -75,6 +80,12 @@ I wanted to try using a photoresistor to see if I could use environmental light 
 I hooked up the photoresistor as a voltage divider, and had readings coming in smoothly. The readings were from 0-4095 so I had to map it to 0-127 (MIDI values are always in a range of 0-127). I used the control surface library’s sendControlChange function to send midi values, and although this worked, it kept crashing the midi receiver (Hairless Midi-Serial Bridge). Technically it was working, but probably flooding the midi receiver.
 
 I had it working, but then I ran into an issue with my serial monitor in the Arduino IDE. It stopped opening entirely after Hairless MIDI crashed. Despite restarting all the softwares, disconnecting the MIDI-Serial bridge, reconnecting all the hardware connections, changing all the USB-OTG settings to all possible settings and even restarting the pc, this kept happening. Still not sure what caused it, but having the usb mode and type set to ‘hardware CDC’ despite the upload saying I required USB-OTG, seemed to finally work, although it had not before.
+
+Since I didn't get to do any "musicking", I practiced my shaker and called it a day
+
+??? note "Video"
+
+    <iframe width="315" height="560" src="https://youtube.com/shorts/mDEF-iOQibo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## **Day 05**
 
@@ -86,6 +97,10 @@ It worked great! And while being frustrating after all the code I had written, i
 
 It was time to test the light-based controller in the music software. And it worked great! The best part was that all three controllers were working simultaneously, with no crash or lag at all. On one side, with a few more simple potentiometers, this could become the control surface that I’ve been wanting, while replacing the potentiometers with other sensors could create a variety of new ways to control the software, including environmental inputs, vital signs like heart-rate, movement, and more.
 
+??? note "Video"
+
+    <iframe width="315" height="560" src="https://www.youtube.com/shorts/N35zNoM4MlQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ??? tip "Why MIDI"
 
     The main purpose of using MIDI as a method is that music softwares are built to allow infinite control through MIDI controllers. I can now map the light sensor to absolutely anything. It can change the pitch of an instrument, or add effects, control volume, and a lot more. It can also control non-music softwares including visual-based ones like Touch Designer, or even light controller softwares for stages and performances.
@@ -94,18 +109,25 @@ It was time to test the light-based controller in the music software. And it wor
 
 **_Makin' Music_**
 
-Armed with three controllers – one slider, one rotary and a light sensor – it was finally time to play around with the software! I plugged them all in, giving them different functions. I applied a multitude of effects to a single control so I could change and control it by controlling the light falling on the sensor. It felt amazing to control it like this, similar to some modern interfaces using proximity sensors, except I built it from scratch with almost a single line of code per controller.
+Armed with three controllers – one slider, one rotary and a light sensor – it was finally time to play around with the software! I plugged them all in, giving them different functions. I applied a multitude of effects to a single control so I could change and control it by controlling the light falling on the sensor. It felt amazing to control it like this, similar to some modern interfaces using proximity sensors, except I built it from scratch with almost a single line of code per controller. Playing around was fun, and I ended up jamming a while.
 
 A few friends came over and played around as well and I loved seeing them have fun with it! Mostly they were playing with the settings I had already left on, but it would be interesting to see how someone would apply the use of a light based midi controller. I also ended up playing with my lamp and phone torch, and also with the shadows of my hands and fingers. It was also interesting how the sound would suddenly change because someone walked into the balcony, or opened a door, or leaned over the table.
 
 Although not a very complex device or anything life-changing, the feeling of making something and playing with it is always amazing. And also thinking about how one would use it. I keep thinking of my morning alarms, what if I could have one that matches with the threshold of light from the sun until it rings? An instrument that changes effects and tones based on the lighting conditions and colours of the environment?
 
-<!--
+??? note "Jammin"
+
+    ![](../images/mdef_02/days/day_6_1.jpg)
+
 ## **Day 07**
 
-**_Light Controller_** -->
+**_MediaPipe & Touch Designer_**
 
-## **Day 07**
+??? note "images"
+
+    ![](../images/mdef_02/days/day_7_1.png)
+
+## **Day 08**
 
 _Coming soon..._
 
