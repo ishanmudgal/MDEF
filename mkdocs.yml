@@ -10,7 +10,9 @@ repo_url: "https://github.com/fablabbcn/mdef-template"
 nav:
   - HOME: index.md
   # - ABOUT: about/me.md
-  - MDEF02: mdef_02/mdef_02.md
+  - MDEF02: 
+      - Days: mdef_02/mdef_02.md
+      - SoA: mdef_02/methodology.md
   - STUDIO 01:
       - Context: studio_01/context.md
       - Prototyping the Actions: studio_01/action_prototypes.md
