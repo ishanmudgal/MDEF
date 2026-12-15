@@ -85,7 +85,7 @@ Since I didn't get to do any "musicking", I practiced my shaker and called it a 
 
 ??? note "Video"
 
-    <iframe width="315" height="560" src="https://youtube.com/shorts/mDEF-iOQibo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="689" height="1225" src="https://www.youtube.com/embed/mDEF-iOQibo" title="14 December 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## **Day 05**
 
@@ -99,7 +99,7 @@ It was time to test the light-based controller in the music software. And it wor
 
 ??? note "Video"
 
-    <iframe width="315" height="560" src="https://www.youtube.com/shorts/N35zNoM4MlQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="689" height="1225" src="https://www.youtube.com/embed/N35zNoM4MlQ" title="Light controller MIDI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ??? tip "Why MIDI"
 
