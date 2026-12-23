@@ -141,15 +141,11 @@ It was actually much easier to set up than I thought it would be, the warm-up be
 
 ??? note "Video"
 
-    blahblah
-
 ## **Day 09**
 
 ***MediaPipe & Touch Designer - Exploring Hand Tracking***I
 
 ??? note "Video"
-
-    blahblah
 
 ## **Day 10**
 
