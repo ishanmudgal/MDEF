@@ -13,6 +13,7 @@ nav:
   - MDEF02: 
       - Days: mdef_02/mdef_02.md
       - SoA: mdef_02/methodology.md
+  - Business Innovation: mdef_02/business_innovation.md
   - STUDIO 01:
       - Context: studio_01/context.md
       - Prototyping the Actions: studio_01/action_prototypes.md

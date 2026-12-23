@@ -123,12 +123,41 @@ Although not a very complex device or anything life-changing, the feeling of mak
 
 **_MediaPipe & Touch Designer_**
 
+Setting up Media Pipe was easy enough, Touch designer is a bit more complex specially for the goal of making a midi controller, as I have not worked with the data aspect of it much. I tried out some of my previous experiments to warm up.
+
+Media Pipe was working fine. It's using my phone camera as an input. The detection worked like a charm. I put nulls on everything to understand what kind of data it was giving me. There were lots of interesting things to use.
+
 ??? note "images"
 
     ![](../images/mdef_02/days/day_7_1.png)
 
 ## **Day 08**
 
+***MediaPipe & Touch Designer - Exploring Hand Tracking***I
+
+I tried a few tutorials to use the hand tracking, and played around with the possibilities. If I could make simple shapes that move with tracking and return the values, that would help with control when it becomes a MIDI controller.
+
+It was actually much easier to set up than I thought it would be, the warm-up before really helped. I had the handtracking controlling basic shapes and effects pretty quick.
+
+??? note "Video"
+
+    blahblah
+
+## **Day 09**
+
+***MediaPipe & Touch Designer - Exploring Hand Tracking***I
+
+??? note "Video"
+
+    blahblah
+
+## **Day 10**
+
 _Coming soon..._
+
+<!--
+## **Day 00**
+
+_Coming soon..._ -->
 
 ---
