@@ -141,13 +141,15 @@ It was actually much easier to set up than I thought it would be, the warm-up be
 
 ??? note "Video"
 
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/pwXbql2k4aw?si=-RDglKGNstYYby22" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<!-- ## **Day 09**
+
+***MediaPipe & Touch Designer - Exploring Hand Tracking***
+
+??? note "Video" -->
+
 ## **Day 09**
-
-***MediaPipe & Touch Designer - Exploring Hand Tracking***I
-
-??? note "Video"
-
-## **Day 10**
 
 _Coming soon..._
 
